@@ -1,4 +1,4 @@
-## Glossary
+# Glossary
 
 Welcome to the `vpp-sim` wiki! For now, this will serve as a (mostly unstructured) glossary of terms relevant to this project. Over time, it will be expanded into a more structured reference for simulation concepts, use-cases, and learning resources.
 
