@@ -4,7 +4,7 @@ Welcome to the `vpp-sim` wiki! For now, this will serve as a (mostly unstructure
 
 ## Virtual Power Plants (VPPs)
 
-A ** Virtual Power Plant (VPP) ** is a cyber-physical system that orchestrates heterogeneous distributed energy resources (DERs) and demand response assets through advanced control, optimization, and market integration.
+A **Virtual Power Plant (VPP)** is a cyber-physical system that orchestrates heterogeneous distributed energy resources (DERs) and demand response assets through advanced control, optimization, and market integration.
 
 Key technical aspects include:
 * Centralized or decentralized optimization algorithms to manage DER dispatch
