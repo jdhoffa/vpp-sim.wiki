@@ -1,5 +1,3 @@
-# Telemetry & KPIs
-
 ## Overview
 
 `vpp-sim` emits per-timestep telemetry and end-of-run KPIs for performance assessment and regression checks.
