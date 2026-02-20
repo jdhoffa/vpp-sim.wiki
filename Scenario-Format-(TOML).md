@@ -1,5 +1,3 @@
-# Scenario Format (TOML)
-
 ## Overview
 
 Scenarios define the simulation configuration. `vpp-sim` supports built-in presets and TOML files.
