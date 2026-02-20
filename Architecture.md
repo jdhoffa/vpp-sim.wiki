@@ -1,5 +1,3 @@
-# Architecture
-
 ## Overview
 
 `vpp-sim` is a timestep simulation engine with modular device models, controller logic, scenario configuration, and optional telemetry/API surfaces.
