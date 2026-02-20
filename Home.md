@@ -10,7 +10,7 @@ This project simulates a small C&I site-scale Virtual Power Plant (VPP) in fast-
 - [Controller Behavior](https://github.com/jdhoffa/vpp-sim/wiki/Controller-Behaviour)
 - [Telemetry & KPIs](https://github.com/jdhoffa/vpp-sim/wiki/Telemetry-&-KPIs)
 - [HTTP API](./HTTP-API.md)
-- [Contributing & Development](./Contributing-and-Development.md)
+- [Contributing & Development](https://github.com/jdhoffa/vpp-sim/wiki/Contributing-&-Development)
 
 ## Project Scope
 
